@@ -1,0 +1,8 @@
+{
+  "name": "Chord Runner",
+  "description": "An educational 2D pixel-art side-scrolling runner where players learn piano chords by jumping over obstacles using keyboard or MIDI input.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
